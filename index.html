@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>생명의 연대기와 뇌과학: 귀여움부터 생체지표까지</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Noto Sans KR', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1E293B',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8fafc; }
+        .fade-in { animation: fadeIn 1s ease-in-out; }
+        .slide-up { animation: slideUp 0.8s ease-out forwards; opacity: 0; transform: translateY(30px); }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { to { opacity: 1; transform: translateY(0); } }
+        
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+        
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0; bottom: 0; left: 50%;
+            width: 4px; background: #E2E8F0;
+            transform: translateX(-50%);
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-br from-indigo-900 via-primary to-blue-600 text-white py-20 px-4 text-center relative overflow-hidden shadow-xl fade-in">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+CjxwYXRoIGQ9Ik01NCA0NmwtMjYtMjZMNCA0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMDUpIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+')] opacity-30"></div>
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span class="inline-block py-1 px-3 rounded-full bg-indigo-800/50 text-indigo-100 text-sm font-semibold mb-4 border border-indigo-400/30 backdrop-blur-sm">
+                Neuroscience & Evolutionary Biology
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-black mb-6 leading-tight tracking-tight">
+                생명의 연대기와 호르몬의 흔적
+            </h1>
+            <p class="text-xl md:text-2xl font-light mb-8 text-indigo-100 opacity-90">
+                귀여움의 뇌과학부터 성인기의 생체 지표까지
+            </p>
+            <div class="inline-flex items-center gap-3 bg-white/10 px-6 py-3 rounded-2xl backdrop-blur-md border border-white/20">
+                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary text-xl">
+                    <i class="fa-solid fa-user-doctor"></i>
+                </div>
+                <div class="text-left">
+                    <p class="text-xs text-indigo-200 font-medium">Medical Advisor</p>
+                    <p class="text-lg font-bold">안산대학교 물리치료학과 심경섭 교수</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 py-16">
+
+        <!-- Intro Description -->
+        <div class="text-center mb-20 max-w-3xl mx-auto slide-up">
+            <i class="fa-solid fa-microscope text-4xl text-primary mb-4 opacity-80"></i>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                생명은 난자와 정자가 만나 터뜨리는 <strong class="text-primary">'징크 스파크'</strong>로 시작됩니다. 
+                자궁 내에서 겪은 호르몬의 역사는 우리 몸에 고스란히 <strong class="text-primary">'생체 지표'</strong>로 남으며, 
+                진화의 산물인 <strong class="text-primary">'귀여움'</strong>은 뇌의 보상 회로를 자극해 생존을 이끌어냅니다. 
+                이 경이로운 생물학적 서사를 지금 확인해보세요.
+            </p>
+        </div>
+
+        <!-- Section 1: Cuteness & Survival -->
+        <section class="mb-24 slide-up delay-100">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-xl bg-pink-100 text-pink-500 flex items-center justify-center text-2xl shadow-sm">
+                    <i class="fa-solid fa-baby"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-dark">귀여움은 세상을 구한다</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Baby Schema -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-slate-100 card-hover relative overflow-hidden">
+                    <div class="absolute -right-6 -top-6 text-pink-50 opacity-50 text-9xl z-0">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="text-xl font-bold mb-4 text-pink-600 flex items-center gap-2">
+                            <i class="fa-solid fa-shield-cat"></i> 유아도식 (Baby Schema)
+                        </h3>
+                        <p class="text-slate-600 mb-4 leading-relaxed">
+                            크고 둥근 머리, 큰 눈! 인간의 뇌는 아기나 동물의 귀여운 외형을 보면 본능적으로 애정과 양육 행동을 유발하도록 설계되었습니다. 이는 무방비 상태인 유아의 생존 확률을 높이는 가장 강력한 <strong>진화적 무기</strong>입니다.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-500 mt-1"></i> <span>도파민(Dopamine) & 옥시토신(Oxytocin) 뿜뿜!</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-500 mt-1"></i> <span>편도체 활성 감소 ➔ 공격성 저하 & 온순해짐</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cute Aggression -->
+                <div class="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-8 shadow-lg text-white card-hover relative overflow-hidden">
+                    <div class="absolute -right-6 -top-6 text-slate-700 opacity-50 text-9xl z-0">
+                        <i class="fa-solid fa-face-grin-squint"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="text-xl font-bold mb-4 text-accent flex items-center gap-2">
+                            <i class="fa-solid fa-bolt"></i> 귀여운 공격성 (Cute Aggression)
+                        </h3>
+                        <p class="text-slate-300 mb-4 leading-relaxed">
+                            "너무 귀여워서 깨물어 주고 싶어!"<br>
+                            치명적으로 귀여운 대상을 볼 때 나타나는 이 공격성은 진짜 해치려는 것이 아닙니다. 뇌가 감당하기 벅찰 만큼 <strong>넘치는 긍정적 감정을 조절하고 스스로 평정심을 되찾기 위해 밟는 '뇌의 브레이크(정서적 반사 작용)'</strong>입니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Brain processing - Cute vs Beautiful -->
+        <section class="mb-24 slide-up delay-200">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-500 flex items-center justify-center text-2xl shadow-sm">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-dark">뇌의 이중 처리: 귀여움 vs 예쁨</h2>
+            </div>
+            
+            <p class="text-slate-600 mb-8 max-w-2xl">
+                보상 회로가 켜지기 전, 뇌는 대상을 평가합니다. 하지만 '귀여움'과 '매력(이쁨/잘생김)'을 인지하는 경로는 <strong>기억의 개입 여부</strong>에서 결정적인 차이를 보입니다.
+            </p>
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <!-- Fast Track -->
+                    <div class="p-8 md:p-10 border-b md:border-b-0 md:border-r border-slate-100 bg-blue-50/50 relative">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-blue-100 rounded-bl-full opacity-50"></div>
+                        <div class="inline-block px-3 py-1 bg-blue-500 text-white text-xs font-bold rounded-full mb-4 uppercase tracking-wide">
+                            Fast Track (약 130ms)
+                        </div>
+                        <h3 class="text-2xl font-black text-blue-900 mb-2">귀여움 인지</h3>
+                        <p class="text-blue-600 font-medium mb-6">선천적 생존 본능 (기억 개입 X)</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex gap-4 items-start">
+                                <div class="w-8 h-8 rounded-full bg-blue-200 flex items-center justify-center text-blue-700 font-bold shrink-0">1</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">이마엽 (mOFC)의 즉각 판단</h4>
+                                    <p class="text-sm text-slate-600">시각 정보가 채 분석되기도 전에 '돌봐야 할 대상'임을 반사적으로 식별합니다.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-8 h-8 rounded-full bg-blue-200 flex items-center justify-center text-blue-700 font-bold shrink-0">2</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">보상 회로 다이렉트 활성</h4>
+                                    <p class="text-sm text-slate-600">측좌핵(NAc)으로 신호를 보내 "귀엽다"고 정의 내리기 전에 이미 본능적으로 끌리게 됩니다.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slow Track -->
+                    <div class="p-8 md:p-10 relative">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-purple-100 rounded-bl-full opacity-50"></div>
+                        <div class="inline-block px-3 py-1 bg-purple-500 text-white text-xs font-bold rounded-full mb-4 uppercase tracking-wide">
+                            Slow Track
+                        </div>
+                        <h3 class="text-2xl font-black text-purple-900 mb-2">이쁨/잘생김 인지</h3>
+                        <p class="text-purple-600 font-medium mb-6">후천적/사회적 학습 (기억 개입 O)</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex gap-4 items-start">
+                                <div class="w-8 h-8 rounded-full bg-purple-200 flex items-center justify-center text-purple-700 font-bold shrink-0">1</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">해마(Hippocampus) 대조</h4>
+                                    <p class="text-sm text-slate-600">방추얼굴영역(FFA)에서 대상을 인식하고, 해마에 저장된 '개인의 취향, 사회적 미의 기준'과 대조합니다.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-8 h-8 rounded-full bg-purple-200 flex items-center justify-center text-purple-700 font-bold shrink-0">2</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">조건부 보상 회로 활성</h4>
+                                    <p class="text-sm text-slate-600">대조 결과가 긍정적일 때 비로소 둘레엽을 거쳐 바닥핵의 보상 회로가 켜집니다.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Biomarkers Timeline -->
+        <section class="mb-24 slide-up delay-300 relative">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-500 flex items-center justify-center text-2xl shadow-sm">
+                    <i class="fa-solid fa-dna"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-dark">태아기 호르몬이 남긴 '생체 지표'</h2>
+            </div>
+
+            <div class="relative py-10 timeline-line">
+                <!-- Item 1 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between w-full mb-16">
+                    <div class="order-1 w-full md:w-5/12 mb-6 md:mb-0">
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-amber-400 text-right card-hover">
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">징크 스파크 (Zinc Spark)</h3>
+                            <p class="text-sm text-slate-600">
+                                난자와 정자가 만나 융합하는 찰나, 난자는 수십억 개의 아연(Zinc) 이온을 폭발적으로 뿜어냅니다. 이 '생명의 첫 축포'는 다정자 수정을 막고 배아의 건강도를 판별하는 지표가 됩니다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="order-2 w-12 h-12 bg-amber-400 rounded-full flex items-center justify-center text-white font-bold shadow-lg border-4 border-white z-10">1</div>
+                    <div class="order-3 w-full md:w-5/12"></div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between w-full mb-16">
+                    <div class="order-1 w-full md:w-5/12 hidden md:block"></div>
+                    <div class="order-2 w-12 h-12 bg-teal-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg border-4 border-white z-10 mb-6 md:mb-0">2</div>
+                    <div class="order-3 w-full md:w-5/12">
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-teal-500 text-left card-hover">
+                            <div class="flex items-center gap-2 mb-2">
+                                <h3 class="text-xl font-bold text-slate-800">손가락 2D:4D 비율</h3>
+                                <span class="text-xs px-2 py-1 bg-teal-100 text-teal-700 rounded-full">테토남/테토녀</span>
+                            </div>
+                            <p class="text-sm text-slate-600">
+                                태아기 안드로겐(남성호르몬) 노출량이 많을수록 4번째 손가락이 2번째보다 깁니다. 이들은 통계적으로 심폐지구력, 근력, 승부욕이 높아 엘리트 스포츠에 유리한 신체 조건을 가질 확률이 높습니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between w-full mb-16">
+                    <div class="order-1 w-full md:w-5/12 mb-6 md:mb-0">
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-indigo-500 text-right card-hover">
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">안면 골격 (코의 크기)</h3>
+                            <p class="text-sm text-slate-600">
+                                호르몬 동기화로 인해 코가 크게 발달한 경우, 넓은 비강을 통해 산소 섭취(호흡 효율) 능력이 우수하며, 발생학적으로 안드로겐 수용체 작용에 의존하므로 생식기 발달 크기와도 유의미한 양(+)의 상관관계를 보입니다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="order-2 w-12 h-12 bg-indigo-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg border-4 border-white z-10">3</div>
+                    <div class="order-3 w-full md:w-5/12"></div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between w-full">
+                    <div class="order-1 w-full md:w-5/12 hidden md:block"></div>
+                    <div class="order-2 w-12 h-12 bg-rose-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg border-4 border-white z-10 mb-6 md:mb-0">4</div>
+                    <div class="order-3 w-full md:w-5/12">
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-rose-500 text-left card-hover">
+                            <div class="flex items-center gap-2 mb-2">
+                                <h3 class="text-xl font-bold text-slate-800">고환의 크기와 양육 본능</h3>
+                                <span class="text-xs px-2 py-1 bg-rose-100 text-rose-700 rounded-full">PNAS 연구</span>
+                            </div>
+                            <p class="text-sm text-slate-600">
+                                성인 남성의 고환 크기가 작을수록 뇌의 보상 회로가 '번식(Mating)'보다는 '양육(Parenting)'에 강하게 반응하도록 세팅되어 있어, 더욱 가정적이고 육아에 헌신적인 성향을 보일 확률이 높습니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Caution Banner -->
+        <div class="bg-slate-100 rounded-2xl p-6 border-l-4 border-slate-400 flex items-start gap-4 mb-20 fade-in">
+            <i class="fa-solid fa-circle-exclamation text-slate-400 text-xl mt-1"></i>
+            <div>
+                <h4 class="font-bold text-slate-700 mb-1">통계적 경향성과 신경가소성</h4>
+                <p class="text-sm text-slate-600">
+                    본 내용은 발생학, 내분비학, 스포츠 생물학의 학술적 근거를 바탕으로 단지 내용을 요약 시각화한 것입니다. 
+                    생체 지표는 <strong>통계적 경향성</strong>일 뿐 절대적 결정론으로 해석해서는 안 됩니다. 인간의 행동과 운동 능력은 선천적 하드웨어뿐만 아니라, 
+                    소뇌와 대뇌피질의 반복적인 '신경가소성 학습(소프트웨어)'을 통해 후천적으로 완성됩니다.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer & References -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto">
+            <h4 class="text-white font-bold mb-6 flex items-center gap-2 border-b border-slate-700 pb-2">
+                <i class="fa-solid fa-book-bookmark"></i> 주요 학술 참조 문헌 (References)
+            </h4>
+            <ul class="space-y-4 text-sm font-light">
+                <li class="pl-4 border-l-2 border-slate-700">
+                    <strong class="text-slate-300">Mascaro, J. S., Hackett, P. D., & Rilling, J. K. (2013).</strong> 
+                    Testicular volume is inversely correlated with nurturing-related brain activity in human fathers. 
+                    <em class="text-slate-400">Proceedings of the National Academy of Sciences (PNAS)</em>, 110(39), 15746-15751.
+                </li>
+                <li class="pl-4 border-l-2 border-slate-700">
+                    <strong class="text-slate-300">Ikegaya, H., Iwase, M., Iino, M., et al. (2021).</strong> 
+                    Nose size indicates maximum penile length. 
+                    <em class="text-slate-400">Basic and Clinical Andrology</em>, 31(1), 3.
+                </li>
+                <li class="pl-4 border-l-2 border-slate-700">
+                    <strong class="text-slate-300">Duncan, F. E., Que, E. L., et al. (2016).</strong> 
+                    The zinc spark is an inorganic signature of human egg activation. 
+                    <em class="text-slate-400">Scientific Reports</em>, 6, 24737.
+                </li>
+                <li class="pl-4 border-l-2 border-slate-700">
+                    <strong class="text-slate-300">Kringelbach, M. L., Stark, E. A., Alexander, C., et al. (2016).</strong> 
+                    On Cuteness: Unlocking the Parental Brain and Beyond. 
+                    <em class="text-slate-400">Trends in Cognitive Sciences</em>, 20(7), 545-558.
+                </li>
+                <li class="pl-4 border-l-2 border-slate-700">
+                    <strong class="text-slate-300">Manning, J. T., Scutt, D., Wilson, J., & Lewis-Jones, D. I. (1998).</strong> 
+                    The ratio of 2nd to 4th digit length: a predictor of sperm numbers and concentrations of testosterone, luteinizing hormone and oestrogen. 
+                    <em class="text-slate-400">Human Reproduction</em>, 13(11), 3000-3004.
+                </li>
+            </ul>
+            
+            <div class="mt-12 text-center text-xs opacity-50 pt-8 border-t border-slate-800/50">
+                &copy; 2026 Ansan University Dept. of Physical Therapy. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
